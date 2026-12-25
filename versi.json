@@ -1,3 +1,16 @@
 {
- "patch": {}
+ "patch": {
+  "16": {
+   "versi": "0.6.1",
+   "nomor": 1,
+   "url": "patch/16-1.pck",
+   "ukuran": 17784796,
+   "sha": "bdbe8ab84da37e0b325a4620fe9f00ad01c3da3fc5746122506cca2e81367ccd",
+   "ttd": "DqbBMs8cadrSeYL4V4CMSRg0jYuiJcMWx9rTnBoI4T98NVJIq9l/rvmIzLFDdoHfDozEHE/9J53UTqWqeTCR8YD5iX8PUvjfR92otTK2pORNWlZi//jDymAu6V5iBkkhOIA9BgZ0L0LO2/7fiFpZqxytiWjRRpczkPP6xxM32no6pY8CYRO7JZrDGUlOSAhPWVZ7xAVlg/WGX5l6zxXjeSljjaguwdqpNeiNBcWWYQOtptiau3v9jQ0im4xiOPq9v2l43juI4tzlvghzkj5rmOBH35rG97xZcAASqWrB8fU0W0tU0VDZ9eeZWM10HWFnEH/yXSoER+InYExhKW5NSA==",
+   "catatan": {
+    "id": "LIMINAL jauh lebih ringan. Senter dan eskalator diperbaiki. Karakter tidak lagi menembus benda. Cara berenang dan memanjat baru. Petunjuk lebih jelas. Panel TUGAS dan obrolan diperbaiki.",
+    "en": "LIMINAL runs much lighter. Flashlight and escalators fixed. No more walking through objects. New swimming and climbing. Clearer hints. TASKS panel and chat fixed."
+   }
+  }
+ }
 }
