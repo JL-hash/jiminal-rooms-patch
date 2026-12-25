@@ -23,6 +23,18 @@
     "id": "Gelapnya goa, pipa dan uap, eskalator, es, rumah, trotoar, dan ubin kolam diperbaiki. Benda di balik tembok tidak bisa diambil lagi. Berenang bisa ngebut. Tombol menu tidak lagi tertutup navigasi HP. Pilihan grafik VERY LOW. BUAT ROOM ONLINE punya tombol sendiri.",
     "en": "Fixed cave lights, pipes and steam, escalators, ice, houses, sidewalks and pool tiles. No more reaching items through walls. Faster swimming. Menu button no longer sits under the phone navigation bar. New VERY LOW graphics option. HOST ONLINE has its own button."
    }
+  },
+  "18": {
+   "versi": "0.8.1",
+   "nomor": 1,
+   "url": "patch/18-1.pck",
+   "ukuran": 295840,
+   "sha": "a4e5c43af7014064d9dacc21aeb4905175877cb1faa74e531fefc6f387c1aa05",
+   "ttd": "eQOJVzgpNh37307gCg8kJq7MTQ/K5XfKsI/XSxEGcKmu0lEjqhLmWHDfDRFzNPcWepShxz8NB5CVTQK75zcDkMZQsBcXEJvLa/cX/RTLVfjYq+X8QGfgy2rgplm65nc52B+dOIvmhnZEojrzlkWzKQZtMF6SiuZHkOi6tDrJMBNIv+iDM7icCxTT2A32bAmMzoINwjuc1RYpbhOX/zlbsATNAAXA1wysICOmNigMLWNcoS5bHy46ufwyMh4I0KAQ+JVSJk8HGbyhcBSGJbowCS8Q3U5esPVqzOb70bnLg+NdYAldBAOoqdmoSml7+q3gWDAZKgAoTSDKX5W8Kkz3vQ==",
+   "catatan": {
+    "id": "Saat tumbang, karakter sekarang benar-benar merangkak dan tidak melayang. Grafik VERY LOW jauh lebih ringan di semua map selain LOBBY. Ketajaman otomatis menjaga FPS di HP yang berat. Ping online lebih rendah.",
+    "en": "Downed players now really crawl instead of floating. VERY LOW graphics run much lighter on every map except LOBBY. Auto sharpness keeps FPS steady on weaker phones. Lower online ping."
+   }
   }
  }
 }
