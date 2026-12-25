@@ -11,6 +11,18 @@
     "id": "LIMINAL jauh lebih ringan. Senter dan eskalator diperbaiki. Karakter tidak lagi menembus benda. Cara berenang dan memanjat baru. Petunjuk lebih jelas. Panel TUGAS dan obrolan diperbaiki.",
     "en": "LIMINAL runs much lighter. Flashlight and escalators fixed. No more walking through objects. New swimming and climbing. Clearer hints. TASKS panel and chat fixed."
    }
+  },
+  "17": {
+   "versi": "0.7.1",
+   "nomor": 1,
+   "url": "patch/17-1.pck",
+   "ukuran": 37421280,
+   "sha": "6f695368af3e772a41ad2e35e8bd6313fb29c8e422558706434dd229dca024a6",
+   "ttd": "Y8A6FJAv6Wa1RlhnY7XivheF0bSMSrwTrvLSg/IveT7xVEddgHpan0pxtf8R4wo7RYAze6UT3t0YO39ygqQXGhZxCRwkp4oARUXgz4xRpcx2vzOxUDcw7LLS65u5lOGj7rRLJqON43ce1D4tC5YzQZhJph3EsfpwL3cDvLbP24Mz39v5OnHA6dqIoQuU9/AVSuhI2eY9Tem12OJ5YL2cd4IMEqKLp+RwaIVEBM5oFI73/QidFOhOOLPg3dOSS58k/PZsnoOlaulJBunHhC1oGrqHRaNN/fDUp9gKhGBqEsNLgQWEhwYxbyup245L2SAZRqLUcGoFog6wUzjLoCZixQ==",
+   "catatan": {
+    "id": "Gelapnya goa, pipa dan uap, eskalator, es, rumah, trotoar, dan ubin kolam diperbaiki. Benda di balik tembok tidak bisa diambil lagi. Berenang bisa ngebut. Tombol menu tidak lagi tertutup navigasi HP. Pilihan grafik VERY LOW. BUAT ROOM ONLINE punya tombol sendiri.",
+    "en": "Fixed cave lights, pipes and steam, escalators, ice, houses, sidewalks and pool tiles. No more reaching items through walls. Faster swimming. Menu button no longer sits under the phone navigation bar. New VERY LOW graphics option. HOST ONLINE has its own button."
+   }
   }
  }
 }
