@@ -25,15 +25,15 @@
    }
   },
   "18": {
-   "versi": "0.8.1",
-   "nomor": 1,
-   "url": "patch/18-1.pck",
-   "ukuran": 295840,
-   "sha": "a4e5c43af7014064d9dacc21aeb4905175877cb1faa74e531fefc6f387c1aa05",
-   "ttd": "eQOJVzgpNh37307gCg8kJq7MTQ/K5XfKsI/XSxEGcKmu0lEjqhLmWHDfDRFzNPcWepShxz8NB5CVTQK75zcDkMZQsBcXEJvLa/cX/RTLVfjYq+X8QGfgy2rgplm65nc52B+dOIvmhnZEojrzlkWzKQZtMF6SiuZHkOi6tDrJMBNIv+iDM7icCxTT2A32bAmMzoINwjuc1RYpbhOX/zlbsATNAAXA1wysICOmNigMLWNcoS5bHy46ufwyMh4I0KAQ+JVSJk8HGbyhcBSGJbowCS8Q3U5esPVqzOb70bnLg+NdYAldBAOoqdmoSml7+q3gWDAZKgAoTSDKX5W8Kkz3vQ==",
+   "versi": "0.8.2",
+   "nomor": 2,
+   "url": "patch/18-2.pck",
+   "ukuran": 3528212,
+   "sha": "64777be70c2fdd1fd34619ff72508de5673c48a6d6c67d757d1c6f9cc3c98781",
+   "ttd": "Gf992iLKjoLGFklI4TVeNp6Sx0Kuqho1N/DtqHySNBkkxTLUMweC7yPh6d/QuwPE9ankVIjxkM7eHF+6K7NUAfJBTA63Qx8kZzrGDNfRocaBbO1g7kHSeqo3Gi6WKVzuG9U6gL/OR7LLKVy3IRMlfOpB8g7HWLqyo2wi9KiVpSCmAxpE9A9lH+a05SfhcpPQMw+UrlgADKJTswoId+bVfNfnigYhMOKC7SnaicbAQp0EDrZb7VEMUJnf3l0zRwS3yGjcuU6AoW53/45fST2vk7pFukm/WJSxF6QoHx2V6yYAUrJyj9jmpnS/HjD+7U/CEIuGQEG+b6rBnVS8BeLZ3w==",
    "catatan": {
-    "id": "Saat tumbang, karakter sekarang benar-benar merangkak dan tidak melayang. Grafik VERY LOW jauh lebih ringan di semua map selain LOBBY. Ketajaman otomatis menjaga FPS di HP yang berat. Ping online lebih rendah.",
-    "en": "Downed players now really crawl instead of floating. VERY LOW graphics run much lighter on every map except LOBBY. Auto sharpness keeps FPS steady on weaker phones. Lower online ping."
+    "id": "Rumah kayu dan eskalator diperbaiki. Bangkit gratis 1x tiap main, sesudahnya memakai Revive. SHOP jadi 3D. Chat pindah ke kiri di atas analog. Layar penuh dijaga di HP yang barnya suka muncul lagi.",
+    "en": "Wooden house and escalators fixed. One free revive per run, then Revive items are used. 3D shop. Chat moved above the left stick. Full screen is kept on phones whose bars keep coming back."
    }
   }
  }
